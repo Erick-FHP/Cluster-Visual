@@ -1,0 +1,122 @@
+/* =========================
+   GLOBAL
+   ========================= */
+QMainWindow {
+    background-color: #0F172A;
+}
+
+QWidget {
+    background-color: #0F172A;
+    color: #E5E7EB;
+    font-family: "Segoe UI";
+    font-size: 10pt;
+}
+
+/* =========================
+   SIDEBAR
+   ========================= */
+#SideBar {
+    background-color: #111827;
+    border-right: 1px solid #1F2937;
+}
+
+/* =========================
+   LABELS
+   ========================= */
+QLabel {
+    color: #9CA3AF;
+}
+
+QLabel#Title {
+    color: #E5E7EB;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+/* =========================
+   BUTTONS
+   ========================= */
+QPushButton {
+    background-color: #38BDF8;
+    color: #020617;
+    border-radius: 6px;
+    padding: 6px 10px;
+}
+
+QPushButton:hover {
+    background-color: #0EA5E9;
+}
+
+QPushButton:pressed {
+    background-color: #0284C7;
+}
+
+QPushButton:disabled {
+    background-color: #475569;
+    color: #CBD5E1;
+}
+
+/* =========================
+   INPUTS
+   ========================= */
+QSpinBox,
+QComboBox {
+    background-color: #1F2933;
+    border: 1px solid #374151;
+    border-radius: 4px;
+    padding: 4px;
+    selection-background-color: #38BDF8;
+}
+
+/* =========================
+   SLIDERS
+   ========================= */
+QSlider::groove:horizontal {
+    height: 4px;
+    background: #1F2937;
+    border-radius: 2px;
+}
+
+QSlider::handle:horizontal {
+    background: #38BDF8;
+    width: 12px;
+    margin: -4px 0;
+    border-radius: 6px;
+}
+
+/* =========================
+   FRAMES / CARDS
+   ========================= */
+QFrame {
+    background-color: #111827;
+    border-radius: 8px;
+}
+
+/* =========================
+   PLOT AREA
+   ========================= */
+#PlotArea {
+    background-color: #4B4345;/*#0F172A;*/
+}
+
+/* =========================
+   SCROLLBARS
+   ========================= */
+QScrollBar:vertical {
+    background: #0F172A;
+    width: 8px;
+}
+
+QScrollBar::handle:vertical {
+    background: #374151;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #4B5563;
+}
+
+QScrollBar::add-line,
+QScrollBar::sub-line {
+    height: 0;
+}
